@@ -1,0 +1,101 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #EDEDED; 
+    font-size: 16px;
+    font-family: "Source Sans 3", sans-serif;
+}
+
+body { 
+    max-width: 375px; 
+    margin: 0 auto; 
+    background-color: white; 
+}
+
+/*Header Styles*/
+header {
+    padding: 10px 15px; 
+    border-bottom: 1px solid #DBDBDB; 
+    background-color: white; 
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+}
+
+.logo {
+    width: auto;
+    height: 60px; 
+}
+
+.avatar {
+    width: auto;
+    height: 45px;
+    border-radius: 50%; 
+    object-fit: cover;
+}
+
+/* Post */
+
+.post-head{
+    display: flex;
+    align-items: center;
+    height: 9%;
+}
+
+.author-info{
+    padding-left: 8px;
+}
+.author-info p{
+    margin: 0;
+}
+
+.author-info .author-name, .likes, .user-name{
+    font-weight: bold;
+}
+
+.author-info .location{
+    font-size: 0.85em;
+}
+
+.post-image{
+    width: 100%; 
+    height: auto;
+    display: block;
+}
+
+.post-actions{
+    display: flex;
+    gap: 15px;
+    padding: 10px 15px 5px;
+}
+button{
+    padding: 0;
+    background-color: transparent;
+    border-style: none;
+}
+
+button:hover{
+    opacity: 0.7;
+}
+
+.icon{
+    height: 30px;
+    width: 30px;
+}
+
+.post-head, .comment, .likes, .post-actions{
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.likes{
+    margin-top: 7px;
+}
+.comment{
+    padding-bottom: 10px;
+}
+
+
